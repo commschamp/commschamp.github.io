@@ -20,8 +20,8 @@ Libraries
 
 Package management
 
-* [cc.vcpkg](https://github.com/commschamp/cc.vcpkg) See release notes of the [2025-05-16](https://github.com/commschamp/cc.vcpkg/releases/tag/2025-05-160).
-* [cc.buildroot](https://github.com/commschamp/cc.buildroot) See release notes of the [2025-05-160](https://github.com/commschamp/cc.buildroot/releases/tag/2025-05-16).
+* [cc.vcpkg](https://github.com/commschamp/cc.vcpkg) See release notes of the [2025-05-16](https://github.com/commschamp/cc.vcpkg/releases/tag/2025-05-16).
+* [cc.buildroot](https://github.com/commschamp/cc.buildroot) See release notes of the [2025-05-16](https://github.com/commschamp/cc.buildroot/releases/tag/2025-05-16).
 * [meta-commschamp](https://github.com/commschamp/meta-commschamp) See release notes of the [2025-05-16](https://github.com/commschamp/meta-commschamp/releases/tag/2025-05-16).
 
 Tools

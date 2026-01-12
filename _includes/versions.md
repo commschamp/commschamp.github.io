@@ -2,6 +2,7 @@ Versions Compatibilty Table
 
 | commsdsl2comms | COMMS Library | CommsDSL Specification |
 |---------------------------------------------------------|
+| (>=) v8.0 | (>=) v5.5 | (<=) v8.0|
 | (>=) v7.3 | (>=) v5.4.5 | (<=) v7.1|
 | (>=) v7.2 | (>=) v5.4.4 | (<=) v7.1|
 | (>=) v7.1 | (>=) v5.4.2 | (<=) v7.0|
