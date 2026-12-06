@@ -16,7 +16,7 @@ Libraries
 
 * [cc.mqtt5.libs](https://github.com/commschamp/cc.mqtt5.libs) See release notes of the [v1.0.8](https://github.com/commschamp/cc.mqtt5.libs/releases/tag/v1.0.8).
 * [cc.mqtt311.libs](https://github.com/commschamp/cc.mqtt311.libs) See release notes of the [v1.0.8](https://github.com/commschamp/cc.mqtt311.libs/releases/tag/v1.0.8).
-* [cc.mqttsn.libs](https://github.com/commschamp/cc.mqttsn.libs) See release notes of the [v2.0.12](https://github.com/commschamp/cc.mqtt311.libs/releases/tag/v1.0.12).
+* [cc.mqttsn.libs](https://github.com/commschamp/cc.mqttsn.libs) See release notes of the [v2.0.12](https://github.com/commschamp/cc.mqttsn.libs/releases/tag/v2.0.12).
 
 Package management
 
